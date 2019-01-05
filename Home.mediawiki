@@ -3,6 +3,7 @@ Welcome to the HwWobbe.github.io wiki!
 * Extend the MarkDown styling of this page.
 * Try adding a trivial TW5 file, or perhaps just a generated structure of static pages.
 * the file (type) may be a requirement
+* subFolders seem to be possible within a repo.  This appeared in Joe's setup.
 * Apperently there is a delay in seeing the effect of an update Commit.
 * Review AccessMethods and the documentation findings contained in TwH.
 
