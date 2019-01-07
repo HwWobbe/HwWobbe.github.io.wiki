@@ -6,6 +6,8 @@ Welcome to the HwWobbe.github.io wiki!
 * subFolders seem to be possible within a repo.  This appeared in Joe's setup.
 * Apperently there is a delay in seeing the effect of an update Commit.
 * Review AccessMethods and the documentation findings contained in TwH.
+* Increased use of Pull Requests
+* Wiki review
 
 ----
 === Considerations ===
