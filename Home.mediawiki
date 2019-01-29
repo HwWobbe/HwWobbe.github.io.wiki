@@ -4,6 +4,8 @@ Welcome to the HwWobbe.github.io wiki!
 # Desktop access workflows are developing nicely.
 # ...
 
+* There is a command that offers to clone this wiki locally.
+
 ----
 === ... ===
 
